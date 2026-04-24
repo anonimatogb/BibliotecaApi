@@ -5,7 +5,7 @@ header('Content-Type: application/json');
 try {
     require_once 'db/db.php';
     require_once 'models/Livro.php';
-    require_once 'controllers/LivroController.php';
+    require_once 'controller/LivroController.php';
     $db = (new Database())->conectar();
     $model = new Livro($db);
     $controller = new LivroController($model);

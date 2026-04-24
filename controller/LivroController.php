@@ -43,7 +43,8 @@ class LivroController
     }
 
     public function destroy($id){
-      $this->model->delete($dados);
+
+      $this->model->delete($id);
         echo json_encode(['mensagem' => 'Livro deletado com sucseso']);
 
     
